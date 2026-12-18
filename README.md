@@ -13,9 +13,12 @@ open research problems under checks I design.
   that one". Deterministic code and independent verifier models then try to break every proposal,
   and nothing is used before it passes. I measured how many real relationships the pipeline finds
   with a benchmark built from Haiku, Sonnet and Opus runs. An integer-programming solver then
-  checks live order books for baskets that pay out in every possible outcome. It runs in paper
-  trading only: simulated trades on live public data. The code and many design decisions were
-  made by Claude under my supervision. The repository is being cleaned up for release.
+  checks live order books for baskets that pay out in every possible outcome. It ran in paper
+  trading only: simulated trades on live public data. After five and a half days of recording I
+  stopped the project on its own measurements: the opportunities are real but too small and too
+  short-lived to pay a small operator. The code and many design decisions were made by Claude
+  under my supervision. Code, benchmarks and results:
+  [polymarket-arbitrage-research](https://github.com/IgnacioBolivarCenteno/polymarket-arbitrage-research).
 - **Research with teams of AI agents.** I run multi-agent workflows (Claude, and OpenAI's GPT-6.3
   Astra for the hardest mathematics) on open problems. I choose the problem, set up the attack,
   and require independent checks before anything counts: separate agents that recompute each
