@@ -2,8 +2,8 @@
 
 Physicist with a computational background (final-year physics degree at UNED, Madrid). I work in
 scientific Python and simulation codes (DFTB+, LAMMPS, ADDA), and I build with large language
-models: pipelines where models propose and other models verify, and teams of AI agents that attack
-open research problems under checks I design.
+models: pipelines that put them to work on real data, and teams of AI agents that attack open
+research problems under checks I design.
 
 ## Building with LLMs
 
