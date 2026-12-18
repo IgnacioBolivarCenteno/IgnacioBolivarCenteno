@@ -51,10 +51,18 @@ open research problems under checks I design.
   classes. The LMFDB team had computed the same data on its own;
   [Andrew Sutherland confirmed](https://github.com/LMFDB/lmfdb/issues/7221#issuecomment-6733124750)
   that the counts agree exactly, so the database uses theirs and mine served as an independent check.
+- **Which formulation should be the default in ADDA?** A benchmark of the formulations of the
+  light-scattering code ADDA (LDR, FCD, IGT_SO and IGT) for spheres against exact Mie theory:
+  1,003 runs at 32 combinations of size and refractive index. On the default grid, the formulation
+  proposed as the new default (IGT_SO) underestimates extinction by about 2.9% for optically soft
+  spheres, where the current default (LDR) is within a few hundredths of a percent, and it is less
+  accurate at 23 of the 32 points for about the same cost. Report, tables, figures and scripts are in
+  [adda-formulation-benchmark](https://github.com/IgnacioBolivarCenteno/adda-formulation-benchmark).
+  Not yet reviewed by the ADDA maintainers.
 
 How AI was used in these results: for the spanning-forest bound, the key step was found by GPT-6.3
 Astra working from notes prepared with Claude; Claude agents checked the argument, wrote the Lean
-proof and drafted the text. For the codes and the LMFDB data, Claude agents wrote and ran the
+proof and drafted the text. For the codes, the LMFDB data and the ADDA benchmark, Claude agents wrote and ran the
 searches and the checks under my direction, and separate agents rebuilt and rechecked every result
 before it was sent. I chose the problems, directed the work and approved what was published.
 
