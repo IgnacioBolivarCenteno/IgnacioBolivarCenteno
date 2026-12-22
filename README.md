@@ -1,11 +1,9 @@
 # Ignacio Bolívar Centeno
 
-Physicist with a computational background (final-year physics degree at UNED, Madrid). My work is
-computational research in physics and mathematics: simulations of metal nanoparticles (DFTB+,
-LAMMPS, ADDA, scientific Python) and open problems where a result can be checked exactly, by
-independent recomputation or by a machine-checked proof. The published results and the software
-below were done with heavy use of AI agents that I direct; the last section says how for each
-project.
+Physicist with a computational background, finishing a physics degree at UNED (Madrid). I work on
+computational physics, mostly simulations of metal nanoparticles, and on open problems in
+mathematics where a result can be checked exactly, by independent recomputation or by a
+machine-checked proof.
 
 ## Research results
 
@@ -67,27 +65,17 @@ project.
 
 - **APAB: do logically related prediction markets offer arbitrage?** A Python system (with a Rust
   core for the live market feed) that finds logical relationships between Polymarket markets, such
-  as "this outcome implies that one", and then uses an integer-programming solver to check live
-  order books for baskets that pay out in every possible outcome. The relationships are proposed
-  by language models that read the full resolution rules of each market; deterministic code and
-  independent verifier models then try to break every proposal, and nothing is used before it
-  passes. A benchmark measures how many real relationships the pipeline finds. It ran in paper
-  trading only: simulated trades on live public data. After five and a half days of recording I
-  stopped the project on its own measurements: the opportunities are real but too small and too
-  short-lived to pay a small operator. Code, benchmarks and results:
+  as "this outcome implies that one", and uses an integer-programming solver to check live order
+  books for baskets that pay out in every possible outcome. Language models read the resolution
+  rules and propose the relationships; code and a separate verifier test each one before it is
+  used. It ran in paper trading only: simulated trades on live public data. After five and a half
+  days of recording I stopped the project on its own measurements: the opportunities are real but
+  too small and too short-lived to pay a small operator. Code, benchmarks and results:
   [polymarket-arbitrage-research](https://github.com/IgnacioBolivarCenteno/polymarket-arbitrage-research).
 
-## How AI was used
+## Use of AI
 
-For the mathematics and the ADDA benchmark I run teams of AI agents (Claude, and OpenAI's GPT-6.3
-Astra for the hardest mathematics). I choose the problem, set up the attack, and require
-independent checks before anything counts: separate agents that recompute each result, exact
-arithmetic, searches for earlier work and, where it fits, a machine-checked proof in Lean.
-
-- Spanning-forest bound: the key step was found by GPT-6.3 Astra working from notes prepared with
-  Claude; Claude agents checked the argument, wrote the Lean proof and drafted the text.
-- Codes, LMFDB data and ADDA benchmark: Claude agents wrote and ran the searches and the checks
-  under my direction, and separate agents rebuilt and rechecked every result before it was sent.
-- APAB: the code and many design decisions were made by Claude under my supervision.
-
-I chose the problems, directed the work and approved what was published.
+The research results and the software above were produced largely with AI models, Anthropic's Claude
+and, for the forest bound, OpenAI's GPT-6.3 Astra. They wrote most of the code and did much of the
+mathematics; I chose the problems, directed the work and decided what to publish. Each repository
+says what was done with which model.
