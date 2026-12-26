@@ -7,13 +7,44 @@ machine-checked proof.
 
 ## Research results
 
-- **A bound towards the Kahn-Grimmett-Winkler conjecture.** In a random spanning forest of any
-  finite weighted graph, any two edges e and f satisfy P(e, f) ≤ (76/75) P(e) P(f). The conjecture
-  says the factor can be 1 and is open; the best factor before was about 1.0188. The proof is
-  checked in Lean 4 with only the standard axioms. Statement, proof, certificate and programs are in
-  [spanning-forest-negative-correlation](https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation),
-  archived on Zenodo as [10.5281/zenodo.25341014](https://doi.org/10.5281/zenodo.25341014)
-  (2026-12-17). Not yet reviewed by anyone outside.
+Each repository has the exact statements, the proofs or data, what has been checked and by whom, and how the
+work was done.
+
+### Mathematics
+
+"Checked in Lean" means a complete Lean 4 proof with only the standard axioms. None of these proofs has
+been reviewed by a human expert yet.
+
+- **Towards the Kahn-Grimmett-Winkler conjecture.** The conjecture says that any two edges of a random
+  spanning forest of a finite weighted graph are negatively correlated. It is open. Six partial results:
+  the inequality with an extra factor 76/75 for every graph (I. O. Bado has since proved it with 81/80);
+  the inequality itself for graphs in which some four vertices touch every edge, for two further
+  families of edge pairs, and for large graphs in several dense and random classes; and an average
+  version for every graph. Five are checked in Lean, the one on dense and random graphs in part.
+  [spanning-forest-negative-correlation](https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation)
+- **Ratios of the numbers of spanning forests.** Three conjectures of Bencs and Csikvári are proved: among
+  connected graphs with n vertices, the complete graph has the smallest ratio between the number of
+  spanning forests with s components and with s - 1 components. Checked in Lean.
+  [spanning-forest-ratios](https://github.com/IgnacioBolivarCenteno/spanning-forest-ratios),
+  [10.5281/zenodo.25662820](https://doi.org/10.5281/zenodo.25662820)
+- **Random rooted forests on directed graphs.** The probability that two vertices lie in different trees
+  never decreases when the common root weight is increased, for every weighted digraph. This answers a question
+  of Avena, Driessen and Koperberg. Checked in Lean.
+  [rooted-forests-on-digraphs](https://github.com/IgnacioBolivarCenteno/rooted-forests-on-digraphs),
+  [10.5281/zenodo.25667008](https://doi.org/10.5281/zenodo.25667008)
+- **Negative dependence in random permutations.** A conjecture of Su, Zou and Hu is proved: if what is known
+  about some cards of a random deal is changed to larger numbers, the other cards tend to be smaller.
+  Checked in Lean.
+  [permutation-negative-dependence](https://github.com/IgnacioBolivarCenteno/permutation-negative-dependence),
+  [10.5281/zenodo.25663737](https://doi.org/10.5281/zenodo.25663737)
+- **Acyclic subgraphs of cubic graphs.** The share of edge sets without a cycle is bounded away from 1 for all
+  3-regular graphs, and tends to 0 as they grow. This answers a question of Borbényi, Csikvári and Luo.
+  The first part is checked in Lean.
+  [acyclic-subgraphs-of-cubic-graphs](https://github.com/IgnacioBolivarCenteno/acyclic-subgraphs-of-cubic-graphs),
+  [10.5281/zenodo.25667317](https://doi.org/10.5281/zenodo.25667317)
+
+### Codes and computations
+
 - **New linear codes over GF(4).** Thirteen codes whose minimum distance is one or two above the
   lower bounds in Markus Grassl's tables at [codetables.de](https://www.codetables.de), as read
   on 2026-11-05; together they raise 29 cells of the table. They were sent to the table's
@@ -26,11 +57,11 @@ machine-checked proof.
   [table of bounds for constant-weight codes](https://aeb.win.tue.nl/codes/Andw.html) on
   2026-11-09.
 - **Jacobians among abelian threefolds over F_11 and F_13.** For
-  [LMFDB issue 7221](https://github.com/LMFDB/lmfdb/issues/7221) I computed which of the 22,046
-  isogeny classes with unknown status contain a Jacobian, and the number of Jacobians in all 80,914
-  classes. The LMFDB team had computed the same data on its own;
+  [LMFDB issue 7221](https://github.com/LMFDB/lmfdb/issues/7221): a computation of which of the
+  22,046 isogeny classes with unknown status contain a Jacobian, and of the number of Jacobians in all
+  80,914 classes. The LMFDB team had computed the same data on its own;
   [Andrew Sutherland confirmed](https://github.com/LMFDB/lmfdb/issues/7221#issuecomment-6733124750)
-  that the counts agree exactly, so the database uses theirs and mine served as an independent check.
+  that the counts agree exactly, so the database uses theirs and this one served as an independent check.
 - **Which formulation should be the default in ADDA?** A benchmark of the formulations of the
   light-scattering code ADDA (LDR, FCD, IGT_SO and IGT) for spheres against exact Mie theory:
   1,003 runs at 32 combinations of size and refractive index. On the default grid, the formulation
@@ -72,10 +103,3 @@ machine-checked proof.
   days of recording I stopped the project on its own measurements: the opportunities are real but
   too small and too short-lived to pay a small operator. Code, benchmarks and results:
   [polymarket-arbitrage-research](https://github.com/IgnacioBolivarCenteno/polymarket-arbitrage-research).
-
-## Use of AI
-
-The research results and the software above were produced largely with AI models, Anthropic's Claude
-and, for the forest bound, OpenAI's GPT-6.3 Astra. They wrote most of the code and did much of the
-mathematics; I chose the problems, directed the work and decided what to publish. Each repository
-says what was done with which model.
