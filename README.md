@@ -5,6 +5,27 @@ computational physics, mostly simulations of metal nanoparticles, and on open pr
 mathematics where a result can be checked exactly, by independent recomputation or by a
 machine-checked proof.
 
+## Physics
+
+- **Degree thesis (in progress, defence in June 2027): optical, electronic and structural
+  properties of gold and silver nanoparticles from DFTB simulations**, at UNED in collaboration
+  with a group at the ICMM-CSIC whose experimental nanoparticles serve as the reference. I built
+  a complete workflow from geometry to electronic structure to optical spectrum (SCC-DFTB and
+  real-time TD-DFTB in DFTB+) for gold and silver clusters from tens of atoms to more than 2,000,
+  with geometry generation and analysis in Python. The method is validated with a set of 34
+  convergence calculations. When my spectra disagreed with published ones, I reproduced the
+  exact protocol of the parameter set's authors, in correspondence with them, and showed that my
+  calculation was correct. I then diagnosed the underlying flaw in the published parameter set
+  and built a first corrected set: with it the plasmon resonance of gold appears in the
+  simulated spectra and behaves much as it should. Further refinement is planned. The
+  simulations run for hours on three machines (Apple M4, Ryzen under WSL2 and a Xeon server),
+  with OpenMP scaling and dense matrices of several GB. The code is not public yet.
+- **Research internship at the ICMM-CSIC (January 2026).** To predict the optical spectra of the
+  gold, silver and gold-silver nanoparticles the group makes, I moved the problem from TD-DFTB,
+  which needed days per particle, to the discrete dipole approximation (ADDA): spectra of
+  hundreds of particles of different sizes, shapes and orientations in minutes on a laptop,
+  averaged and including substrate and medium, close to the measured spectra.
+
 ## Research results
 
 Each repository has the exact statements, the proofs or data, what has been checked and by whom, and how the
@@ -70,27 +91,6 @@ been reviewed by a human expert yet.
   accurate at 23 of the 32 points for about the same cost. Report, tables, figures and scripts are in
   [adda-formulation-benchmark](https://github.com/IgnacioBolivarCenteno/adda-formulation-benchmark).
   Not yet reviewed by the ADDA maintainers.
-
-## Physics
-
-- **Degree thesis (in progress, defence in June 2027): optical, electronic and structural
-  properties of gold and silver nanoparticles from DFTB simulations**, at UNED in collaboration
-  with a group at the ICMM-CSIC whose experimental nanoparticles serve as the reference. I built
-  a complete workflow from geometry to electronic structure to optical spectrum (SCC-DFTB and
-  real-time TD-DFTB in DFTB+) for gold and silver clusters from tens of atoms to more than 2,000,
-  with geometry generation and analysis in Python. The method is validated with a set of 34
-  convergence calculations. When my spectra disagreed with published ones, I reproduced the
-  exact protocol of the parameter set's authors, in correspondence with them, and showed that my
-  calculation was correct. I then diagnosed the underlying flaw in the published parameter set
-  and built a first corrected set: with it the plasmon resonance of gold appears in the
-  simulated spectra and behaves much as it should. Further refinement is planned. The
-  simulations run for hours on three machines (Apple M4, Ryzen under WSL2 and a Xeon server),
-  with OpenMP scaling and dense matrices of several GB. The code is not public yet.
-- **Research internship at the ICMM-CSIC (January 2026).** To predict the optical spectra of the
-  gold, silver and gold-silver nanoparticles the group makes, I moved the problem from TD-DFTB,
-  which needed days per particle, to the discrete dipole approximation (ADDA): spectra of
-  hundreds of particles of different sizes, shapes and orientations in minutes on a laptop,
-  averaged and including substrate and medium, close to the measured spectra.
 
 ## Software
 
