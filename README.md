@@ -49,6 +49,12 @@ been reviewed by a human expert yet.
   a list of known geometric facts.
   [shortest-closed-geodesic-on-spheres](https://github.com/IgnacioBolivarCenteno/shortest-closed-geodesic-on-spheres),
   [10.5281/zenodo.25702062](https://doi.org/10.5281/zenodo.25702062)
+- **The second Griffiths inequality for O(n) spins.** In a ferromagnet whose spins are unit vectors in n dimensions,
+  strengthening one bond should never weaken the correlation of two spins. This is known for n = 1 and 2 and
+  open for n ≥ 3. Special cases for every n ≥ 3: four spins, graphs without a wheel minor, and some pairs on
+  five spins; for n = 3 several of them are due to T. S. Tomar. The case of four spins is checked in Lean.
+  [griffiths-inequality-vector-spins](https://github.com/IgnacioBolivarCenteno/griffiths-inequality-vector-spins),
+  [10.5281/zenodo.25702976](https://doi.org/10.5281/zenodo.25702976)
 - **Ratios of the numbers of spanning forests.** Three conjectures of Bencs and Csikvári are proved: among
   connected graphs with n vertices, the complete graph has the smallest ratio between the number of
   spanning forests with s components and with s - 1 components. Checked in Lean.
