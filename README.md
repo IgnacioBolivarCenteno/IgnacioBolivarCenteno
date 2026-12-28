@@ -43,6 +43,12 @@ been reviewed by a human expert yet.
   families of edge pairs, and for large graphs in several dense and random classes; and an average
   version for every graph. Five are checked in Lean, the one on dense and random graphs in part.
   [spanning-forest-negative-correlation](https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation)
+- **The shortest closed geodesic on a sphere.** On every smooth surface with the shape of a sphere, of area A,
+  a shortest closed geodesic has length L with L² ≤ 7.26 A. The best earlier constant I know of is 32 (Rotman,
+  2006); the conjectured one, 2√3 ≈ 3.46, remains open. A Lean proof covers the weaker constant 8 and assumes
+  a list of known geometric facts.
+  [shortest-closed-geodesic-on-spheres](https://github.com/IgnacioBolivarCenteno/shortest-closed-geodesic-on-spheres),
+  [10.5281/zenodo.25702062](https://doi.org/10.5281/zenodo.25702062)
 - **Ratios of the numbers of spanning forests.** Three conjectures of Bencs and Csikvári are proved: among
   connected graphs with n vertices, the complete graph has the smallest ratio between the number of
   spanning forests with s components and with s - 1 components. Checked in Lean.
