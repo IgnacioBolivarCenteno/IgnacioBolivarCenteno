@@ -75,6 +75,12 @@ been reviewed by a human expert yet.
   The first part is checked in Lean.
   [acyclic-subgraphs-of-cubic-graphs](https://github.com/IgnacioBolivarCenteno/acyclic-subgraphs-of-cubic-graphs),
   [10.5281/zenodo.25667317](https://doi.org/10.5281/zenodo.25667317)
+- **Matroids with positively correlated elements.** Two questions of A. K. Tewari are answered in the negative:
+  bicircular matroids need not be Rayleigh, so two elements can be positively correlated in a random basis, and
+  positroids of rank three need not have the half-plane property. For rank three the criterion behind the first
+  example was known (Sokal; Gao and Wagner). The two main examples are checked in Lean.
+  [half-plane-property-counterexamples](https://github.com/IgnacioBolivarCenteno/half-plane-property-counterexamples),
+  [10.5281/zenodo.25724334](https://doi.org/10.5281/zenodo.25724334)
 
 ### Codes and computations
 
