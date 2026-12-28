@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="A layer of gold atoms that turns into a random forest on the same lattice">
 </picture>
 
-Physicist, finishing a degree at UNED (Madrid). I simulate gold and silver nanoparticles, and I work on open problems in mathematics whose answers can be checked exactly, by recomputation or by a proof in Lean.
+Physicist, finishing a degree at UNED (Madrid). I work on physics simulations and on open problems in mathematics whose answers can be checked exactly, by recomputation or by a proof in Lean. Right now I am simulating the optical properties of gold and silver nanoparticles.
 
 ## Physics
 
