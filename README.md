@@ -42,7 +42,7 @@ Every smooth sphere of area <i>A</i>, however deformed, has one with <i>L</i>² 
 <td width="33%" valign="top">
 <a href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/forest-dark.svg"><img src="assets/forest-light.svg" width="100%" alt="A random spanning forest of a planar graph"></picture></a>
 <br><b><a href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation">Random spanning forests</a></b><br>
-Are any two edges negatively correlated? Six partial results on the Kahn-Grimmett-Winkler conjecture, which is still open.
+Are any two edges negatively correlated? Seven partial results on the Kahn-Grimmett-Winkler conjecture, which is still open.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/IgnacioBolivarCenteno/griffiths-inequality-vector-spins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spins-dark.svg"><img src="assets/spins-light.svg" width="100%" alt="Spins of a ferromagnet on a square lattice"></picture></a>
