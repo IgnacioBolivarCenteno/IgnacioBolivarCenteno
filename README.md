@@ -38,7 +38,7 @@ Physicist, finishing a degree at UNED (Madrid). I work on physics simulations an
 <td width="33%" valign="top">
 <a href="https://github.com/IgnacioBolivarCenteno/shortest-closed-geodesic-on-spheres"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/geodesic-dark.svg"><img src="assets/geodesic-light.svg" width="100%" alt="A closed geodesic around the waist of a sphere"></picture></a>
 <br><b><a href="https://github.com/IgnacioBolivarCenteno/shortest-closed-geodesic-on-spheres">Shortest closed geodesic</a></b><br>
-Every smooth sphere of area <i>A</i>, however deformed, has one with <i>L</i>² ≤ 7.26 <i>A</i>. Best earlier constant I know of: 32. Conjectured: 3.46.
+Every smooth sphere of area <i>A</i>, however deformed, has one with <i>L</i>² ≤ 7.26 <i>A</i>. Best public constant since 2006: 32. Conjectured: 3.46.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/forest-dark.svg"><img src="assets/forest-light.svg" width="100%" alt="A random spanning forest of a planar graph"></picture></a>
