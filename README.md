@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="A layer of gold atoms that turns into a random forest on the same lattice">
 </picture>
 
-Physicist, finishing a degree at UNED (Madrid). I work on physics simulations and on open problems in mathematics whose answers can be checked exactly, by recomputation or by a proof in Lean. Right now I am simulating the optical properties of gold and silver nanoparticles.
+Physicist, finishing a degree at UNED (Madrid). I work on physics simulations and on open problems in mathematics whose answers can be checked exactly, by recomputation or by a proof in Lean. Right now I am simulating the optical properties of gold and silver nanoparticles. The projects under Mathematics and Computation were done largely with AI agents, under my direction.
 
 ## Physics
 
@@ -23,7 +23,8 @@ Physicist, finishing a degree at UNED (Madrid). I work on physics simulations an
 **Thesis** (defence in June 2027), at UNED in collaboration with a group at the ICMM-CSIC whose experimental nanoparticles serve as the reference.
 
 - A complete workflow from geometry to electronic structure to optical spectrum: SCC-DFTB and real-time TD-DFTB in DFTB+, with geometry generation and analysis in Python, validated with 34 convergence calculations.
-- When my spectra disagreed with published ones, I reproduced the exact protocol of the parameter set's authors, in correspondence with them, and showed that my calculation was correct. The flaw was in the published set. With the first corrected set the plasmon resonance of gold behaves much as it should; further refinement is planned.
+- When my spectra disagreed with published ones, I repeated the calculation with the exact protocol of the parameter set's authors, in correspondence with them. It gave my spectrum again, not the published one; the origin of the difference is still open.
+- Separately, I found a flaw in the published parameters for gold and built a first corrected set. With it the plasmon resonance of gold behaves much as it should; further refinement is planned.
 - The simulations run for hours on three machines (Apple M4, Ryzen under WSL2 and a Xeon server), with OpenMP scaling and dense matrices of several GB. The code is not public yet.
 
 **Internship.** TD-DFTB needed days per particle. With ADDA, the spectra of gold, silver and gold-silver particles of different sizes, shapes and orientations take minutes on a laptop, averaged and including substrate and medium.
